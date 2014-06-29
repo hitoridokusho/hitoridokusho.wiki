@@ -37,8 +37,6 @@
 
 みんなで読むのになぜひとり読書会なのかは、もともと [@bouzuya][] がひとりでやっていた読書会だからです。気にしないでください。
 
-GitHub: [hitoridokusho][]
-
 [@bouzuya]: https://twitter.com/bouzuya
 [@hitoridokusho]: https://twitter.com/hitoridokusho
 [hitoridokusho/hibot]: https://github.com/hitoridokusho/hibot
