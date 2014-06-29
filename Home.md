@@ -16,7 +16,7 @@
 
 [doorkeeper]: http://hitoridokusho.doorkeeper.jp/
 [lingr]: http://lingr.com/room/hitoridokusho
-[#1]: https://github.com/hitoridokusho/hitoridokusho/wiki/hitoridokusho1
+[#1]: https://github.com/hitoridokusho/hitoridokusho/wiki/1
 [#2]: https://github.com/hitoridokusho/hitoridokusho/wiki/2
 [#3]: https://github.com/hitoridokusho/hitoridokusho/wiki/3
 [#4]: https://github.com/hitoridokusho/hitoridokusho/wiki/4
