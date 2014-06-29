@@ -1,6 +1,6 @@
 # ひとり読書会
 
-Welcome to the hitoridokusho wiki!
+ひとり読書会のまとめ Wiki です。
 
 ## リンク
 
@@ -16,7 +16,7 @@ Welcome to the hitoridokusho wiki!
 
 [doorkeeper]: http://hitoridokusho.doorkeeper.jp/
 [lingr]: http://lingr.com/room/hitoridokusho
-[#1]: 
-[#2]:
-[#3]:
-[#4]:
+[#1]: https://github.com/hitoridokusho/hitoridokusho/wiki/hitoridokusho1
+[#2]: https://github.com/hitoridokusho/hitoridokusho/wiki/2
+[#3]: https://github.com/hitoridokusho/hitoridokusho/wiki/3
+[#4]: https://github.com/hitoridokusho/hitoridokusho/wiki/4
