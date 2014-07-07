@@ -4,8 +4,8 @@
 
 ## リンク
 
-- [Doorkeeper][]
-- [Lingr][]
+- [Doorkeeper][doorkeeper]
+- [Lingr][lingr]
 - [Twitter: @hitoridokusho][@hitoridokusho]
 - [Hubot: hibot][hitoridokusho/hibot]
 
