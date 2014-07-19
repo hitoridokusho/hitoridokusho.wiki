@@ -5,7 +5,6 @@
 ## 各回まとめ
 ### 予定ページ
 
-- [#6 プログラミングの基礎 (2)][#6]
 - [#7 プログラミングの基礎 (3)][#7]
 
 ### 実績ページ
@@ -15,13 +14,15 @@
 - [#3 AngularJS アプリケーション開発ガイド (3)][#3]
 - [#4 AngularJS アプリケーション開発ガイド (4)][#4]
 - [#5 プログラミングの基礎 (1)][#5]
+- [#6 プログラミングの基礎 (2)][#6]
 
 ## リンク
 
-- [Lingr][lingr] ... チャット
-- [Doorkeeper][doorkeeper] ... イベントページ
-- [Twitter: @hitoridokusho][@hitoridokusho] ... bot 1 (Twitter)
-- [Hubot: hibot][hitoridokusho/hibot] ... bot 2 (Hubot)
+- [ひとり読書会 Doorkeeper][doorkeeper]
+- [ひとり読書会 Hubot][hitoridokusho/hibot] (bot 2)
+- [ひとり読書会 Lingr][lingr]
+- [ひとり読書会 Twitter][@hitoridokusho] (bot 1)
+- [ひとり読書会 Wiki] : https://github.com/hitoridokusho/hitoridokusho/wiki
 
 ## ひとり読書会とは
 
