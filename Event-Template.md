@@ -13,7 +13,7 @@
 イベント時間に [ひとり読書会 Lingr][lingr] にはいってください。
 Skype 通話ができる場合は、[@bouzuya][] に通知してください。招待します。
 
-## その他
+## リンク・その他
 不明点あれば [@bouzuya][] まで mention ください。
 
 - [ひとり読書会 Doorkeeper][doorkeeper]
@@ -27,3 +27,4 @@ Skype 通話ができる場合は、[@bouzuya][] に通知してください。�
 [doorkeeper]: http://hitoridokusho.doorkeeper.jp/
 [lingr]: http://lingr.com/room/hitoridokusho
 [twitter]: https://twitter.com/hitoridokusho
+[wiki]: https://github.com/hitoridokusho/hitoridokusho/wiki
