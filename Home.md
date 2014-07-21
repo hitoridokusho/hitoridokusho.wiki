@@ -24,7 +24,7 @@
 - [ひとり読書会 Hubot][hitoridokusho/hibot] (bot 2)
 - [ひとり読書会 Lingr][lingr]
 - [ひとり読書会 Twitter][@hitoridokusho] (bot 1)
-- [ひとり読書会 Wiki] : https://github.com/hitoridokusho/hitoridokusho/wiki
+- [ひとり読書会 Wiki][wiki]
 
 ## ひとり読書会とは
 
@@ -49,6 +49,7 @@
 [hitoridokusho/hibot]: https://github.com/hitoridokusho/hibot
 [doorkeeper]: http://hitoridokusho.doorkeeper.jp/
 [lingr]: http://lingr.com/room/hitoridokusho
+[wiki]: https://github.com/hitoridokusho/hitoridokusho/wiki
 [#1]: https://github.com/hitoridokusho/hitoridokusho/wiki/1
 [#2]: https://github.com/hitoridokusho/hitoridokusho/wiki/2
 [#3]: https://github.com/hitoridokusho/hitoridokusho/wiki/3
