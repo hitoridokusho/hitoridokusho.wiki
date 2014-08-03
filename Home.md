@@ -5,7 +5,8 @@
 ## 各回まとめ
 ### 予定ページ
 
-- [#11 プログラミングの基礎 (7)][#11]
+- [#12 プログラミングの基礎 (8)][#12]
+- [#13 プログラミングの基礎 (9)][#13]
 
 ### 実績ページ
 
@@ -19,6 +20,7 @@
 - [#8 プログラミングの基礎 (4)][#8]
 - [#9 プログラミングの基礎 (5)][#9]
 - [#10 プログラミングの基礎 (6)][#10]
+- [#11 プログラミングの基礎 (7)][#11]
 
 ## リンク
 
@@ -63,3 +65,5 @@
 [#9]: https://github.com/hitoridokusho/hitoridokusho/wiki/9
 [#10]: https://github.com/hitoridokusho/hitoridokusho/wiki/10
 [#11]: https://github.com/hitoridokusho/hitoridokusho/wiki/11
+[#12]: https://github.com/hitoridokusho/hitoridokusho/wiki/12
+[#13]: https://github.com/hitoridokusho/hitoridokusho/wiki/13
