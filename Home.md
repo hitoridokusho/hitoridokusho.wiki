@@ -2,6 +2,10 @@
 
 ひとり読書会のまとめ Wiki です。
 
+## ひとり読書会とは
+
+[ひとり読書会とは][about] を参照してください。
+
 ## 各回まとめ
 ### 予定ページ
 
@@ -74,3 +78,4 @@
 [#14]: https://github.com/hitoridokusho/hitoridokusho/wiki/14
 [#15]: https://github.com/hitoridokusho/hitoridokusho/wiki/15
 [#16]: https://github.com/hitoridokusho/hitoridokusho/wiki/16
+[about]: https://github.com/hitoridokusho/hitoridokusho/wiki/about
