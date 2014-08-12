@@ -6,10 +6,9 @@
 
 [ひとり読書会とは][about] を参照してください。
 
-## 各回まとめ
+## 各回まとめページ
 ### 予定ページ
 
-- [#15 プログラミングの基礎 (11)][#15]
 - [#16 プログラミングの基礎 (12)][#16]
 
 ### 実績ページ
@@ -28,7 +27,7 @@
 - <del>[#12 プログラミングの基礎 (8)][#12]</del>
 - <del>[#13 プログラミングの基礎 (9)][#13]</del>
 - [#14 プログラミングの基礎 (10)][#14]
-
+- [#15 プログラミングの基礎 (11)][#15]
 
 ## リンク
 
@@ -38,10 +37,11 @@
 - [ひとり読書会 Twitter][@hitoridokusho] (bot 1)
 - [ひとり読書会 Wiki][wiki]
 
-[@hitoridokusho]: https://twitter.com/hitoridokusho
-[hitoridokusho/hibot]: https://github.com/hitoridokusho/hibot
+[about]: https://github.com/hitoridokusho/hitoridokusho/wiki/about
 [doorkeeper]: http://hitoridokusho.doorkeeper.jp/
+[hitoridokusho/hibot]: https://github.com/hitoridokusho/hibot
 [lingr]: http://lingr.com/room/hitoridokusho
+[@hitoridokusho]: https://twitter.com/hitoridokusho
 [wiki]: https://github.com/hitoridokusho/hitoridokusho/wiki
 [#1]: https://github.com/hitoridokusho/hitoridokusho/wiki/1
 [#2]: https://github.com/hitoridokusho/hitoridokusho/wiki/2
@@ -59,4 +59,3 @@
 [#14]: https://github.com/hitoridokusho/hitoridokusho/wiki/14
 [#15]: https://github.com/hitoridokusho/hitoridokusho/wiki/15
 [#16]: https://github.com/hitoridokusho/hitoridokusho/wiki/16
-[about]: https://github.com/hitoridokusho/hitoridokusho/wiki/about
