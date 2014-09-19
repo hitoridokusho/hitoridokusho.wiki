@@ -60,3 +60,4 @@
 [#14]: https://github.com/hitoridokusho/hitoridokusho/wiki/14
 [#15]: https://github.com/hitoridokusho/hitoridokusho/wiki/15
 [#16]: https://github.com/hitoridokusho/hitoridokusho/wiki/16
+[#17]: https://github.com/hitoridokusho/hitoridokusho/wiki/17
