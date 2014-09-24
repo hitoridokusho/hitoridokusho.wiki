@@ -18,9 +18,16 @@
 
 ### K
 
+- `_count` が予約されているのを知らなかった。
+- `#new` `#create` がブロックを取れるのを知らなかった。
+
 ### P
 
+- 次へのリンクが多い。ActiveRecord め……。
+
 ### T
+
+- Ruby on Rails Guides の目次をつくる。
 
 [book]: http://guides.rubyonrails.org/active_record_basics.html
 [@bouzuya]: https://twitter.com/bouzuya
