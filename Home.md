@@ -31,6 +31,12 @@
 - [#16 プログラミングの基礎 (12)][#16]
 - [#17 世界で闘うプログラミング力を鍛える 150 問 (1)][#17]
 
+## 番外編まとめページ
+
+- [Ruby on Rails Guides (1)][#railsguide1]
+- [Ruby on Rails Guides (2)][#railsguide2]
+- [Ruby on Rails Guides (3)][#railsguide3]
+
 ## リンク
 
 - [ひとり読書会 Doorkeeper][doorkeeper]
@@ -63,3 +69,6 @@
 [#16]: https://github.com/hitoridokusho/hitoridokusho/wiki/16
 [#17]: https://github.com/hitoridokusho/hitoridokusho/wiki/17
 [#18]: https://github.com/hitoridokusho/hitoridokusho/wiki/18
+[#railsguide1]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide1
+[#railsguide2]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide2
+[#railsguide3]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide3
