@@ -33,10 +33,10 @@
 
 ## 番外編まとめページ
 
-- [Ruby on Rails Guides Getting Started with Rails (1)][#railsguide1]
-- [Ruby on Rails Guides Getting Started with Rails (2)][#railsguide2]
-- [Ruby on Rails Guides Active Record Basics (3)][#railsguide3]
-- [Ruby on Rails Guides Active Record Validations (4)][#railsguide4]
+- [Ruby on Rails Guides - Getting Started with Rails (1)][#railsguide1]
+- [Ruby on Rails Guides - Getting Started with Rails (2)][#railsguide2]
+- [Ruby on Rails Guides - Active Record Basics (3)][#railsguide3]
+- [Ruby on Rails Guides - Active Record Validations (4)][#railsguide4]
 
 ## リンク
 
