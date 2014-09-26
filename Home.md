@@ -33,10 +33,11 @@
 
 ## 番外編まとめページ
 
-- [Ruby on Rails Guides - Getting Started with Rails (1)][#railsguide1]
-- [Ruby on Rails Guides - Getting Started with Rails (2)][#railsguide2]
-- [Ruby on Rails Guides - Active Record Basics (3)][#railsguide3]
-- [Ruby on Rails Guides - Active Record Validations (4)][#railsguide4]
+- [Ruby on Rails Guides (1) - Getting Started with Rails][#railsguide1]
+- [Ruby on Rails Guides (2) - Getting Started with Rails][#railsguide2]
+- [Ruby on Rails Guides (3) - Active Record Basics][#railsguide3]
+- [Ruby on Rails Guides (4) - Active Record Validations][#railsguide4]
+- [Ruby on Rails Guides (5) - Active Record Validations][#railsguide5]
 
 ## リンク
 
@@ -74,3 +75,4 @@
 [#railsguide2]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide2
 [#railsguide3]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide3
 [#railsguide4]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide4
+[#railsguide5]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide5
