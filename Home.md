@@ -37,7 +37,7 @@
 - [Ruby on Rails Guides (2) - Getting Started with Rails][#railsguide2]
 - [Ruby on Rails Guides (3) - Active Record Basics][#railsguide3]
 - [Ruby on Rails Guides (4) - Active Record Validations][#railsguide4]
-- [Ruby on Rails Guides (5) - Active Record Validations][#railsguide5]
+- [Ruby on Rails Guides (5) - Active Record Callbacks][#railsguide5]
 
 ## リンク
 
