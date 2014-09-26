@@ -1,0 +1,36 @@
+
+Ruby on Rails Guides (v4.1.6)
+- Start Here
+  - [ ] [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)
+- Models
+  - [ ] [Active Record Basics](http://guides.rubyonrails.org/active_record_basics.html)
+  - [ ] [Rails Database Migrations](http://guides.rubyonrails.org/migrations.html)
+  - [ ] [Active Record Validations](http://guides.rubyonrails.org/active_record_validations.html)
+  - [ ] [Active Record Callbacks](http://guides.rubyonrails.org/active_record_callbacks.html)
+  - [ ] [Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
+  - [ ] [Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html)
+- Views
+  - [ ] [WIP] [Action View Overview](http://guides.rubyonrails.org/action_view_overview.html)
+  - [ ] [Layouts and Rendering in Rails](http://guides.rubyonrails.org/layouts_and_rendering.html)
+  - [ ] [Action View Form Helpers](http://guides.rubyonrails.org/form_helpers.html)
+- Controllers
+  - [ ] [Action Controller Overview](http://guides.rubyonrails.org/action_controller_overview.html)
+  - [ ] [Rails Routing from the Outside In](http://guides.rubyonrails.org/routing.html)
+- Digging Deeper
+  - [ ] [Active Support Core Extensions](http://guides.rubyonrails.org/active_support_core_extensions.html)
+  - [ ] [Rails Internationalization API](http://guides.rubyonrails.org/i18n.html)
+  - [ ] [Action Mailer Basics](http://guides.rubyonrails.org/action_mailer_basics.html)
+  - [ ] [WIP] [Testing Rails Applications](http://guides.rubyonrails.org/testing.html)
+  - [ ] [Securing Rails Applications](http://guides.rubyonrails.org/security.html)
+  - [ ] [Debugging Rails Applications](http://guides.rubyonrails.org/debugging_rails_applications.html)
+  - [ ] [Configuring Rails Applications](http://guides.rubyonrails.org/configuring.html)
+  - [ ] [Rails Command Line Tools and Rake Tasks](http://guides.rubyonrails.org/command_line.html)
+  - [ ] [WIP] [Caching with Rails](http://guides.rubyonrails.org/caching_with_rails.html)
+  - [ ] [Asset Pipeline](http://guides.rubyonrails.org/asset_pipeline.html)
+  - [ ] [Working with JavaScript in Rails](http://guides.rubyonrails.org/working_with_javascript_in_rails.html)
+  - [ ] [WIP] [Getting Started with Engines](http://guides.rubyonrails.org/engines.html)
+  - [ ] [WIP] [The Rails Initialization Process](http://guides.rubyonrails.org/initialization.html)
+- Extending Rails
+  - [ ] [WIP] [The Basics of Creating Rails Plugins](http://guides.rubyonrails.org/plugins.html)
+  - [ ] [Rails on Rack](http://guides.rubyonrails.org/rails_on_rack.html)
+  - [ ] [Creating and Customizing Rails Generators](http://guides.rubyonrails.org/generators.html)
