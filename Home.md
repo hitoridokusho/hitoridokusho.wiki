@@ -9,7 +9,7 @@
 ## 各回まとめページ
 ### 予定ページ
 
-- [#18 世界で闘うプログラミング力を鍛える 150 問 (2)][#18]
+- [#19 世界で闘うプログラミング力を鍛える 150 問 (3)][#19]
 
 ### 実績ページ
 
@@ -30,6 +30,7 @@
 - [#15 プログラミングの基礎 (11)][#15]
 - [#16 プログラミングの基礎 (12)][#16]
 - [#17 世界で闘うプログラミング力を鍛える 150 問 (1)][#17]
+- [#18 世界で闘うプログラミング力を鍛える 150 問 (2)][#18]
 
 ## 番外編まとめページ
 
@@ -72,6 +73,7 @@
 [#16]: https://github.com/hitoridokusho/hitoridokusho/wiki/16
 [#17]: https://github.com/hitoridokusho/hitoridokusho/wiki/17
 [#18]: https://github.com/hitoridokusho/hitoridokusho/wiki/18
+[#19]: https://github.com/hitoridokusho/hitoridokusho/wiki/19
 [#railsguide]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide
 [#railsguide1]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide1
 [#railsguide2]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide2
