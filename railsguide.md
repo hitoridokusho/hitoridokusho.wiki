@@ -1,12 +1,11 @@
-
 Ruby on Rails Guides (v4.1.6)
 - Start Here
-  - [ ] [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)
+  - [x] [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)
 - Models
-  - [ ] [Active Record Basics](http://guides.rubyonrails.org/active_record_basics.html)
+  - [x] [Active Record Basics](http://guides.rubyonrails.org/active_record_basics.html)
   - [ ] [Rails Database Migrations](http://guides.rubyonrails.org/migrations.html)
-  - [ ] [Active Record Validations](http://guides.rubyonrails.org/active_record_validations.html)
-  - [ ] [Active Record Callbacks](http://guides.rubyonrails.org/active_record_callbacks.html)
+  - [x] [Active Record Validations](http://guides.rubyonrails.org/active_record_validations.html)
+  - [x] [Active Record Callbacks](http://guides.rubyonrails.org/active_record_callbacks.html)
   - [ ] [Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
   - [ ] [Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html)
 - Views
