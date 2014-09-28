@@ -40,6 +40,7 @@
   - [Ruby on Rails Guides (3) - Active Record Basics][#railsguide3]
   - [Ruby on Rails Guides (4) - Active Record Validations][#railsguide4]
   - [Ruby on Rails Guides (5) - Active Record Callbacks][#railsguide5]
+  - [Ruby on Rails Guides (6) - Active Database Migrations][#railsguide6]
 
 ## リンク
 
