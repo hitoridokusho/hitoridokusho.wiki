@@ -41,7 +41,7 @@
   - [Ruby on Rails Guides (4) - Active Record Validations][#railsguide4]
   - [Ruby on Rails Guides (5) - Active Record Callbacks][#railsguide5]
   - [Ruby on Rails Guides (6) - Active Record Migrations][#railsguide6]
-  - [Ruby on Rails Guides (7) - Active Record Migrations][#railsguide7]
+  - [Ruby on Rails Guides (7) - Active Record Associations][#railsguide7]
 
 ## リンク
 
