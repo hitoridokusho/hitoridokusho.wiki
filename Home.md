@@ -41,6 +41,7 @@
   - [Ruby on Rails Guides (4) - Active Record Validations][#railsguide4]
   - [Ruby on Rails Guides (5) - Active Record Callbacks][#railsguide5]
   - [Ruby on Rails Guides (6) - Active Record Migrations][#railsguide6]
+  - [Ruby on Rails Guides (7) - Active Record Migrations][#railsguide7]
 
 ## リンク
 
@@ -82,3 +83,4 @@
 [#railsguide4]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide4
 [#railsguide5]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide5
 [#railsguide6]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide6
+[#railsguide7]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide7
