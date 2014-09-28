@@ -1,4 +1,4 @@
-# ひとり読書会 番外編 Ruby on Rails Guides (6)
+# ひとり読書会 番外編 Ruby on Rails Guides (7)
 
 ## 日時
 
