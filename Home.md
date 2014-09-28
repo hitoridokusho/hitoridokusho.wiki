@@ -81,3 +81,4 @@
 [#railsguide3]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide3
 [#railsguide4]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide4
 [#railsguide5]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide5
+[#railsguide6]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide6
