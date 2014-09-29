@@ -6,7 +6,7 @@ Ruby on Rails Guides (v4.1.6)
   - [x] [Active Record Migrations](http://guides.rubyonrails.org/migrations.html)
   - [x] [Active Record Validations](http://guides.rubyonrails.org/active_record_validations.html)
   - [x] [Active Record Callbacks](http://guides.rubyonrails.org/active_record_callbacks.html)
-  - [ ] [Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
+  - [x] [Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
   - [ ] [Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html)
 - Views
   - [ ] [WIP] [Action View Overview](http://guides.rubyonrails.org/action_view_overview.html)
