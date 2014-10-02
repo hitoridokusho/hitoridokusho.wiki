@@ -44,6 +44,7 @@
   - [Ruby on Rails Guides (7) - Active Record Associations][#railsguide7]
   - [Ruby on Rails Guides (8) - Active Record Associations][#railsguide8]
   - [Ruby on Rails Guides (9) - Active Record Query Interface][#railsguide9]
+  - [Ruby on Rails Guides (10) - Active Record Query Interface][#railsguide10]
 
 ## リンク
 
@@ -88,3 +89,4 @@
 [#railsguide7]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide7
 [#railsguide8]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide8
 [#railsguide9]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide9
+[#railsguide10]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide10
