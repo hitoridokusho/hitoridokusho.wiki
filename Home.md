@@ -46,6 +46,7 @@
   - [Ruby on Rails Guides (9) - Active Record Query Interface][#railsguide9]
   - [Ruby on Rails Guides (10) - Active Record Query Interface][#railsguide10]
   - [Ruby on Rails Guides (11) - Action Controller Overview][#railsguide11]
+  - [Ruby on Rails Guides (12) - Action Controller Overview][#railsguide12]
 
 ## リンク
 
@@ -92,3 +93,4 @@
 [#railsguide9]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide9
 [#railsguide10]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide10
 [#railsguide11]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide11
+[#railsguide12]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide12
