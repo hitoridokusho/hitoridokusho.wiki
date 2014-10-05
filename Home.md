@@ -82,6 +82,7 @@
 [#17]: https://github.com/hitoridokusho/hitoridokusho/wiki/17
 [#18]: https://github.com/hitoridokusho/hitoridokusho/wiki/18
 [#19]: https://github.com/hitoridokusho/hitoridokusho/wiki/19
+[#20]: https://github.com/hitoridokusho/hitoridokusho/wiki/20
 [#railsguide]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide
 [#railsguide1]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide1
 [#railsguide2]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide2
