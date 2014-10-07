@@ -49,6 +49,7 @@
   - [Ruby on Rails Guides (11) - Action Controller Overview][#railsguide11]
   - [Ruby on Rails Guides (12) - Action Controller Overview][#railsguide12]
   - [Ruby on Rails Guides (13) - Rails Routing from the Outside In][#railsguide13]
+  - [Ruby on Rails Guides (14) - Active Support Core Extensions][#railsguide14]
 
 ## リンク
 
@@ -98,3 +99,4 @@
 [#railsguide11]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide11
 [#railsguide12]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide12
 [#railsguide13]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide13
+[#railsguide14]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide14
