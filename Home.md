@@ -51,6 +51,7 @@
   - [Ruby on Rails Guides (13) - Rails Routing from the Outside In][#railsguide13]
   - [Ruby on Rails Guides (14) - Active Support Core Extensions][#railsguide14]
   - [Ruby on Rails Guides (15) - Active Support Core Extensions][#railsguide15]
+  - [Ruby on Rails Guides (16) - Active Support Core Extensions][#railsguide16]
 
 ## リンク
 
@@ -102,4 +103,5 @@
 [#railsguide13]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide13
 [#railsguide14]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide14
 [#railsguide15]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide15
+[#railsguide16]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide16
 
