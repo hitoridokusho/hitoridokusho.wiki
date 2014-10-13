@@ -14,7 +14,7 @@ Ruby on Rails Guides (v4.1.6)
   - [ ] [Action View Form Helpers](http://guides.rubyonrails.org/form_helpers.html)
 - Controllers
   - [x] [Action Controller Overview](http://guides.rubyonrails.org/action_controller_overview.html)
-  - [ ] [Rails Routing from the Outside In](http://guides.rubyonrails.org/routing.html)
+  - [x] [Rails Routing from the Outside In](http://guides.rubyonrails.org/routing.html)
 - Digging Deeper
   - [ ] [Active Support Core Extensions](http://guides.rubyonrails.org/active_support_core_extensions.html)
   - [ ] [Rails Internationalization API](http://guides.rubyonrails.org/i18n.html)
