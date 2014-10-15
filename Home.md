@@ -56,6 +56,9 @@
   - [Ruby on Rails Guides (16) - Active Support Core Extensions][#railsguide16]
   - [Ruby on Rails Guides (17) - Active Support Core Extensions][#railsguide17]
   - [Ruby on Rails Guides (18) - Active Support Core Extensions][#railsguide18]
+  - [Ruby on Rails Guides (19) - Active Support Core Extensions][#railsguide19]
+  - [Ruby on Rails Guides (20) - Active Support Core Extensions][#railsguide20]
+  - [Ruby on Rails Guides (21) - Active Support Core Extensions][#railsguide21]
 
 ## リンク
 
@@ -111,3 +114,6 @@
 [#railsguide16]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide16
 [#railsguide17]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide17
 [#railsguide18]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide18
+[#railsguide19]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide19
+[#railsguide20]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide20
+[#railsguide21]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide21
