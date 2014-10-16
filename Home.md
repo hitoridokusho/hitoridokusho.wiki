@@ -118,3 +118,5 @@
 [#railsguide19]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide19
 [#railsguide20]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide20
 [#railsguide21]: https://github.com/hitoridokusho/hitoridokusho/wiki/railsguide21
+[#leanux1]: https://github.com/hitoridokusho/hitoridokusho/wiki/leanux1
+[#leanux2]: https://github.com/hitoridokusho/hitoridokusho/wiki/leanux2
