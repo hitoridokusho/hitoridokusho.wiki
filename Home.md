@@ -57,6 +57,7 @@
   - [2014-10-10 Ruby on Rails Guides (17) - Active Support Core Extensions][#railsguide17]
   - [2014-10-12 Ruby on Rails Guides (18) - Active Support Core Extensions][#railsguide18]
   - [2014-10-15 Ruby on Rails Guides (19) - Active Support Core Extensions][#railsguide19]
+  - [2014-10-17 Ruby on Rails Guides (20) - Active Support Core Extensions][#railsguide20]
 - Lean UX
   - [2014-10-06 Lean UX (1)][#leanux1]
   - [2014-10-14 Lean UX (2)][#leanux2]
