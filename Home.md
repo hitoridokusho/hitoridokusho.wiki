@@ -172,3 +172,4 @@
 [#45]: https://github.com/hitoridokusho/hitoridokusho/wiki/45
 [#46]: https://github.com/hitoridokusho/hitoridokusho/wiki/46
 [#47]: https://github.com/hitoridokusho/hitoridokusho/wiki/47
+[#48]: https://github.com/hitoridokusho/hitoridokusho/wiki/48
