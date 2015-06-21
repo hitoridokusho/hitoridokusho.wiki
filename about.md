@@ -11,6 +11,8 @@ Twitter を利用した読書会です。
 
 などがあります。
 
+参加方法などルールについては [ひとり読書会のルール 2.0][rule] を参照してください。
+
 ## ひとり読書会 1.0
 
 みんながひとりで読書する「ひとり読書会」コミュニティです。
@@ -30,3 +32,4 @@ Twitter を利用した読書会です。
 みんなで読むのになぜひとり読書会なのかは、もともと [@bouzuya][] がひとりでやっていた読書会だからです。気にしないでください。
 
 [@bouzuya]: https://twitter.com/bouzuya
+[rule]: https://github.com/hitoridokusho/hitoridokusho/wiki/rule
