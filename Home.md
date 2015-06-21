@@ -18,9 +18,9 @@
 
 - [ひとり読書会 Doorkeeper][doorkeeper]
 - [ひとり読書会 Hubot][hitoridokusho/hibot] (bot 2)
-- [ひとり読書会 Lingr][lingr]
 - [ひとり読書会 Twitter][@hitoridokusho] (bot 1)
 - [ひとり読書会 Wiki][wiki]
+- <del>[ひとり読書会 Lingr][lingr]</del>
 
 [about]: https://github.com/hitoridokusho/hitoridokusho/wiki/about
 [rule]: https://github.com/hitoridokusho/hitoridokusho/wiki/rule
