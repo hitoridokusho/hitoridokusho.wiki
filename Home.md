@@ -97,6 +97,7 @@
 - [ひとり読書会 Wiki][wiki]
 
 [about]: https://github.com/hitoridokusho/hitoridokusho/wiki/about
+[rule]: https://github.com/hitoridokusho/hitoridokusho/wiki/rule
 [doorkeeper]: http://hitoridokusho.doorkeeper.jp/
 [hitoridokusho/hibot]: https://github.com/hitoridokusho/hibot
 [lingr]: http://lingr.com/room/hitoridokusho
